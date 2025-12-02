@@ -1,6 +1,8 @@
 # static_genderizer
 
 static_genderizer is a small Ruby library that detects probable gender and splits first/last name tokens using static CSV datasets loaded at startup. It's intentionally simple and fast — it uses in-memory lookups from CSV files that you provide.
+Doesn't require any API integration, you can provide you own CSV files
+
 
 Key features
 - Load static per-language CSV files (name,gender) from a configurable data directory.

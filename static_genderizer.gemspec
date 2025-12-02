@@ -1,5 +1,9 @@
 # frozen_string_literal: true
 
+lib = File.expand_path('../lib', __FILE__)
+$LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
+require 'static_genderizer'
+
 Gem::Specification.new do |spec|
   spec.name          = "static_genderizer"
   spec.version       = StaticGenderizer::VERSION rescue "0.0.0"
